@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кав'ярня "Старий дворик" у Кременці</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo" data-i18n="brand_name">Кав'ярня "Старий дворик"</a>
+            <nav class="main-nav" id="mainNav">
+                <a href="index.html" class="nav-link active" data-i18n="nav_home">Головна</a>
+                <a href="about.html" class="nav-link" data-i18n="nav_about">Про нас</a>
+                <a href="services.html" class="nav-link" data-i18n="nav_services">Меню</a>
+                <a href="gallery.html" class="nav-link" data-i18n="nav_gallery">Галерея</a>
+                <a href="contacts.html" class="nav-link" data-i18n="nav_contacts">Контакти</a>
+            </nav>
+            <div class="header-controls">
+                <div class="lang-switcher">
+                    <button class="lang-btn active" data-lang="uk">UA</button>
+                    <button class="lang-btn" data-lang="ru">RU</button>
+                    <button class="lang-btn" data-lang="en">EN</button>
+                </div>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-content">
+                <span class="hero-subtitle" data-i18n="hero_subtitle">Затишний куточок у Кременці</span>
+                <h1 data-i18n="hero_title">Кав'ярня "Старий дворик" у Кременці</h1>
+                <p data-i18n="hero_desc">Атмосферне місце в самому серці міста, де на вас чекає запашна кава, свіжа преса та приємний відпочинок.</p>
+                <div class="hero-buttons">
+                    <a href="services.html" class="btn btn-primary" data-i18n="btn_menu">Переглянути меню</a>
+                    <a href="contacts.html" class="btn btn-secondary" data-i18n="btn_contacts">Знайти нас</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="features section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 data-i18n="features_title">Чому обирають нас</h2>
+                    <p data-i18n="features_subtitle">Створено з любов'ю для мешканців та гостей міста</p>
+                </div>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">☕</div>
+                        <h3 data-i18n="feat_1_title">Чудова кава</h3>
+                        <p data-i18n="feat_1_desc">Широкий асортимент класичних та фірмових кавових напоїв на будь-який смак.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🏛️</div>
+                        <h3 data-i18n="feat_2_title">Зручне розташування</h3>
+                        <p data-i18n="feat_2_desc">Знаходимося в самому серці Кременця, у затишному провулку Шевченка.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📚</div>
+                        <h3 data-i18n="feat_3_title">Затишна атмосфера</h3>
+                        <p data-i18n="feat_3_desc">Дерев'яні столики, книжкова полиця та свіжа преса для вашого комфорту.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section section-padding bg-warm">
+            <div class="container text-center">
+                <h2 data-i18n="cta_title">Завітайте до нас на філіжанку кави</h2>
+                <p data-i18n="cta_desc">Ми працюємо щодня з 08:00 до 20:00. Подаруйте собі хвилину затишку!</p>
+                <a href="contacts.html" class="btn btn-primary" data-i18n="cta_btn">Контакти та адреса</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h3 data-i18n="brand_name">Кав'ярня "Старий дворик"</h3>
+                <p data-i18n="footer_desc">Затишна кав'ярня в історичному центрі Кременця.</p>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="footer_hours_title">Графік роботи</h4>
+                <p>Пн-Нд: 08:00 - 20:00</p>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="footer_contacts_title">Контакти</h4>
+                <p>провулок Шевченка, Кременець, Тернопільська область</p>
+                <p>Тел: +380 (97) 053-27-44</p>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2024 Кав'ярня "Старий дворик". <span data-i18n="rights">Усі права захищені.</span></p>
+        </div>
+    </footer>
+
+    <script src="assets/script.js"></script>
+</body>
+</html>
